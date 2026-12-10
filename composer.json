@@ -3,6 +3,11 @@
     "description": "Wrapper for eodhistoricaldata.com",
     "type": "library",
     "license": "MIT",
+    "homepage": "https://www.radicalloop.com",
+    "support": {
+        "issues": "https://github.com/radicalloop/eodhistoricaldata/issues",
+        "source": "https://github.com/radicalloop/eodhistoricaldata"
+    },
     "authors": [
         {
             "name": "Jignesh Solanki",
