@@ -107,4 +107,6 @@ $exchange = (new Eod(new Config($apiToken)))->exchange();
 ## Support
 Contact: [www.radicalloop.com](https://www.radicalloop.com) — hello@radicalloop.com
 
+## Maintained by RadicalLoop
 
+This package is maintained by [RadicalLoop](https://www.radicalloop.com), a custom software and AI agent development studio.
